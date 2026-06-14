@@ -1,0 +1,6 @@
+{
+  "name": "Semantic Social Matching Dashboard",
+  "description": "An interactive dashboard evaluating multi-factor semantic matching and anti-echo chamber recommendation algorithms with real-time tuning and dynamic analytical breakdowns.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
